@@ -115,3 +115,18 @@ h2 {
   background: white;
   border-radius: 10px;
 }
+/* --- BOTÓN ELIMINAR --- */
+.btn-eliminar {
+  padding: 8px 14px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.btn-eliminar:hover {
+  background-color: #c0392b;
+}

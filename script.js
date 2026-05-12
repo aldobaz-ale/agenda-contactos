@@ -62,3 +62,13 @@ function mostrarContactos() {
 
   contenedor.innerHTML = html;
 }
+function eliminarContacto(index) {
+  const nombre = contactos[index].nombre;
+  contactos.splice(index, 1);
+
+  const mensaje = document.getElementById("mensaje");
+  mensaje.textContent = `Contacto "${nombre}" eliminado.`;
+  mensaje.className = "mensaje-error";
+
+  mostrarContactos();
+}
