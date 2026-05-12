@@ -33,3 +33,32 @@ function agregarContacto() {
 
   mostrarContactos();
 }
+function mostrarContactos() {
+  const contenedor = document.getElementById("lista-contactos");
+
+  if (contactos.length === 0) {
+    contenedor.innerHTML = `
+      <div class="sin-contactos">
+        <p>No hay contactos registrados aún.</p>
+      </div>`;
+    return;
+  }
+
+  let html = `<h2>Contactos (${contactos.length})</h2>`;
+
+  contactos.forEach((c, index) => {
+    html += `
+      <div class="tarjeta" id="tarjeta-${index}">
+        <div class="tarjeta-info">
+          <p class="nombre-contacto">${c.nombre}</p>
+          <p>📞 ${c.telefono}</p>
+          <p>✉️ ${c.correo}</p>
+        </div>
+        <button class="btn-eliminar" onclick="eliminarContacto(${index})">
+          Eliminar
+        </button>
+      </div>`;
+  });
+
+  contenedor.innerHTML = html;
+}
