@@ -7,8 +7,21 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>Agenda de Contactos</h1>
-  <p>Sistema de gestión de contactos</p>
+  <div class="contenedor">
+    <h1>📒 Agenda de Contactos</h1>
+
+    <div class="formulario">
+      <h2>Agregar contacto</h2>
+      <input type="text"  id="nombre"    placeholder="Nombre completo" />
+      <input type="tel"   id="telefono"  placeholder="Número de teléfono" />
+      <input type="email" id="correo"    placeholder="Correo electrónico" />
+      <button onclick="agregarContacto()">Agregar contacto</button>
+      <p id="mensaje"></p>
+    </div>
+
+    <div id="lista-contactos"></div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
